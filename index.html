@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noodle corner</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color:#DA291C; /* beige */
+      color: #3b2f2f; /* dark brown */
+    }
+
+    header {
+      background-color: #FFC72C; /* red-brown */
+      color:#DA291C;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    nav {
+      background-color:#DA291C; /* brown */
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #FFC72C;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc99;
+    }
+
+    .hero {
+      
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #f5f0e6;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin: 0;
+      background-color: rgba(139, 58, 58, 0.6);
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      background-color: rgba(160, 82, 45, 0.6);
+      padding: 8px 15px;
+      border-radius: 6px;
+    }
+
+    .content {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .content h2 {
+      color: #8b3a3a;
+    }
+
+    .menu-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .menu-item {
+      background-color: #fff;
+      border: 1px solid #e0d3c0;
+      border-radius: 12px;
+      width: 220px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color:#DA291C;
+      color: #f5f0e6;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Noodle corner</h1>
+    <p>Where every noodle has flavor</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Noodle corner</h1>
+    <p>The yummiest noodles</p>
+  </section>
+
+ 
+  <footer>
+    <p>© 2026 noodle corner | made with ❤️</p>
+  </footer>
+</body>
+</html>
